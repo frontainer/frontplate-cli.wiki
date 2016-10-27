@@ -1,1 +1,6 @@
-Welcome to the frontplate-cli wiki!
+- [frontplateとは](https://github.com/frontainer/frontplate-cli/wiki/frontplate%E3%81%A8%E3%81%AF)
+- [準備](https://github.com/frontainer/frontplate-cli/wiki/2.%E6%BA%96%E5%82%99)
+- [テンプレートからプロジェクトの作成](https://github.com/frontainer/frontplate-cli/wiki/3.%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%81%8B%E3%82%89%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E6%88%90)
+- [プロジェクトのビルドと監視](https://github.com/frontainer/frontplate-cli/wiki/4.-%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E3%81%A8%E7%9B%A3%E8%A6%96)
+- [本番用ビルド](https://github.com/frontainer/frontplate-cli/wiki/5.%E6%9C%AC%E7%95%AA%E7%94%A8%E3%83%93%E3%83%AB%E3%83%89)
+- [設定](https://github.com/frontainer/frontplate-cli/wiki/6.%E8%A8%AD%E5%AE%9A)
