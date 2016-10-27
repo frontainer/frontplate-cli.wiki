@@ -4,3 +4,6 @@
 - [プロジェクトのビルドと監視](https://github.com/frontainer/frontplate-cli/wiki/4.-%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E3%81%A8%E7%9B%A3%E8%A6%96)
 - [本番用ビルド](https://github.com/frontainer/frontplate-cli/wiki/5.%E6%9C%AC%E7%95%AA%E7%94%A8%E3%83%93%E3%83%AB%E3%83%89)
 - [設定](https://github.com/frontainer/frontplate-cli/wiki/6.%E8%A8%AD%E5%AE%9A)
+- [コマンドリスト](https://github.com/frontainer/frontplate-cli/wiki/7.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%83%AA%E3%82%B9%E3%83%88)
+- [ファイル構成](https://github.com/frontainer/frontplate-cli/wiki/8.%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E6%A7%8B%E6%88%90)
+- [スプライト画像の生成](https://github.com/frontainer/frontplate-cli/wiki/9.%E3%82%B9%E3%83%97%E3%83%A9%E3%82%A4%E3%83%88%E7%94%BB%E5%83%8F%E3%81%AE%E7%94%9F%E6%88%90)
